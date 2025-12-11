@@ -1,0 +1,18 @@
+# ملفات المخرجات والمؤقتة (Maven, TestNG, Reports)
+target/
+reports/
+test-output/
+target/surefire-reports/TEST-TestSuite.xml
+target/surefire-reports/TestSuite.txt
+
+# ملفات IDE (Eclipse, IntelliJ, VS Code)
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+.vscode/
+
+# ملفات التشغيل (Drivers) - يفضل عدم تعقب الملفات التنفيذية
+drivers/*.exe
+drivers/*.msedgedriver
